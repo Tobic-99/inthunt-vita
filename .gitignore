@@ -1,0 +1,17 @@
+# Game data and anything generated from it
+/rom/
+/gen/
+*.zip
+*.wav
+*.nv
+# LiveArea images: not in the repository
+/vita/sce_sys/*.png
+/vita/sce_sys/livearea/contents/*.png
+# build output
+/build/
+__pycache__/
+/tools/v33_runtime_targets.txt
+/vita/sce_sys/src/
+# local notes and test scripts
+/HANDOVER.md
+/scripts/v3k_run.sh
